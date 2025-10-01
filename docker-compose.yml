@@ -1,0 +1,13 @@
+version: "3.8"
+services:
+  nats:
+    image: nats:latest
+    container_name: nats
+    ports:
+      - "4222:4222"   # puerto de cliente NATS
+      - "8222:8222"   # puerto de monitor
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    ports:
+      - "6379:6379"
